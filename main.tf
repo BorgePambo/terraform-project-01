@@ -18,6 +18,11 @@ resource "aws_s3_bucket" "example_s3" {
   
 }
 
+resource "aws_s3_bucket" "example_s3_2" {
+  bucket = "new-terraform-s3-12345"
+  
+}
+
 resource "aws_vpc" "main" {
   cidr_block = "10.10.0.0/16"
 
